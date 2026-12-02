@@ -671,7 +671,7 @@
             </span>
 
             <h2 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight mb-2">
-                Happy Birthday, <span id="cake-recipient" class="bg-gradient-to-r from-rose-200 via-amber-200 to-rose-200 bg-clip-text text-transparent">My Love</span>!
+                Happy Birthday, <span id="cake-recipient" class="bg-gradient-to-r from-rose-200 via-amber-200 to-rose-200 bg-clip-text text-transparent">Zainab</span>!
             </h2>
 
             <p class="text-rose-100/85 text-sm max-w-md mx-auto mb-5">
@@ -738,7 +738,7 @@
                     <div>
                         <span class="text-[11px] font-bold uppercase tracking-widest text-rose-300">❤️ My Heart To Yours ❤️</span>
                         <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-white mt-0.5">
-                            Happy Birthday, <span id="card-recipient" class="text-rose-200">My Love</span>!
+                            Happy Birthday, <span id="card-recipient" class="text-rose-200">Zainab</span>!
                         </h2>
                     </div>
                     <div class="text-3xl sm:text-4xl shrink-0">💖</div>
@@ -841,7 +841,7 @@
                     <div class="truncate">
                         <span class="block text-[9px] font-bold uppercase tracking-widest text-rose-300">Made With Love</span>
                         <h3 id="video-modal-title" class="font-display text-base font-bold text-white truncate">
-                            For My <span id="video-recipient-name" class="text-rose-200">Love Zainab</span> ❤️
+                            For My Love, <span id="video-recipient-name" class="text-rose-200">Zainab</span> ❤️
                         </h3>
                     </div>
                 </div>
@@ -914,7 +914,7 @@
            🎨 EASY CUSTOMIZATION CONFIG
            ========================================================================== */
         const CONFIG = {
-            recipientName: "My Love Zainab",
+            recipientName: "Zainab",
             senderName: "Your Love",
             message: "To the one who makes every single day brighter just by being in my life.\n\nMay this birthday bring you endless happiness, gentle moments, and every dream your heart holds. Happy Birthday, my love—I am so grateful for you today and always!",
             surprisePassword: "saaif", // 🔒 Secret password for the surprise button
@@ -1244,7 +1244,6 @@
         const doneVideoBtn = document.getElementById("done-video-btn");
         const localVideoPicker = document.getElementById("local-video-picker");
 
-        // Show romantic "I love you for Infinity ❤️" overlay when surprise video finishes
         nativeVideo.addEventListener("ended", () => {
             videoEndOverlay.classList.remove("hidden");
             playSparkleChime();
@@ -1419,7 +1418,6 @@
                 passwordErrorMsg.textContent = `${funnyMessage} (Attempt #${state.passwordAttempts})`;
                 passwordErrorMsg.classList.remove("hidden");
 
-                // Reveal subtle hint after the 10th failed attempt
                 if (state.passwordAttempts >= 10) {
                     passwordHintMsg.textContent = CONFIG.passwordHint;
                     passwordHintMsg.classList.remove("hidden");
